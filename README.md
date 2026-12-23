@@ -91,3 +91,9 @@ node ~/.claude/skills/html-single-page-pdf/scripts/html_single_page_pdf.mjs ./re
 #### 関連
 
 - [`skills-ja-lint`](https://github.com/torifo/skills-ja-lint) — PDF 化の**前に**日本語 HTML を lint（CJK の隙間が PDF に焼き付くのを防ぐ）
+
+---
+
+## License / ライセンス
+
+[MIT](LICENSE) © 2026 torifo
